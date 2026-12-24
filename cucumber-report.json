@@ -1,0 +1,226 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "ecommerce-validations;place-the-order",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Place the order",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 951097300
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3125291900
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "a login to Ecommerce application with \"vanamsanthosh15@gmail.com\" and \"Test@123\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1661031399
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "Add \"ZARA COAT 3\" to cart",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 112106297
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Verify \"ZARA COAT 3\" is displayed in the cart",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:29"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 958196900
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "Enter Valid details and place the order",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:37"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 217479699
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "Verify order in present in the order history",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:46"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 133899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 2
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "ecommerce-validations;place-the-order",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Place the order",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 901504799
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1717457397
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "a login to Ecommerce2 application with \"vanamsanthosh15@gmail.com\" and \"Test@123\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:57"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2416485300
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "Verify Error message is displayed",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:72"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 170399
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Validation",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "ecommerce-validations;place-the-order",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Place the order",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 529837300
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 782827000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "a login to Ecommerce2 application with \"vanamsanthosh615@gmail.com\" and \"Test@12344\"",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:57"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2374364999
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "Verify Error message is displayed",
+            "match": {
+              "location": "features\\step_definitions\\steps.js:72"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 367700
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Validation",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "ecommerce-validations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Ecommerce Validations",
+    "tags": [],
+    "uri": "features\\Ecommerce.feature"
+  }
+]

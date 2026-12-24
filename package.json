@@ -1,0 +1,28 @@
+{
+  "name": "playrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webtests": "npx playwright test --grep @Web",
+    "clientapppotest": "npx playwright test tests/Clientappsotherway_practise.spec.js --headed",
+    "CucumberRegression": "npx cucumber-js features/Ecommerce.feature --parallel 2 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
